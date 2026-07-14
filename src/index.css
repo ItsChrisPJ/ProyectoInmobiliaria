@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Custom Primary Color (Real Estate Blue) */
+:root {
+  --bs-primary: #0d6efd;
+  --bs-primary-rgb: 13, 110, 253;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(13, 110, 253, 0.95) !important;
+  backdrop-filter: blur(10px);
+}
+
+/* Cards Micro-animations */
+.prop-card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.prop-card-hover:hover {
+  box-shadow: 0 1rem 3rem rgba(0,0,0,.15) !important;
+}
+
+/* Images */
+.card-img-top {
+  transition: transform 0.5s ease;
+}
+.prop-card-hover:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+/* Forms */
+.form-control:focus, .form-select:focus {
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+  border-color: #86b7fe;
+}
+
+/* Modal */
+.modal-content {
+  overflow: hidden;
+}
+
+/* Buttons */
+.btn {
+  transition: all 0.2s ease-in-out;
+}
+.btn:active {
+  transform: scale(0.98);
+}
+
+/* Accordion */
+.accordion-button:not(.collapsed) {
+  background-color: #e7f1ff;
+  color: #0c63e4;
+}
