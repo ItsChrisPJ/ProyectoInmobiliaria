@@ -12,7 +12,7 @@ export default function Navbar() {
   }
 
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm sticky-top">
+    <nav className="navbar navbar-expand-lg bg-primary shadow-sm sticky-top" data-bs-theme="dark">
       <div className="container">
         <Link className="navbar-brand d-flex align-items-center fw-bold" to="/">
           <Building className="me-2" size={24} />
@@ -42,8 +42,8 @@ export default function Navbar() {
             <li className="nav-item">
               <Link className="nav-link" to="/ver">Ver Propiedades</Link>
             </li>
-            <li className="nav-item">
-              <Link className="nav-link btn btn-light text-primary ms-lg-3 px-3 fw-semibold rounded-pill" to="/agregar">
+            <li className="nav-item d-flex align-items-center">
+              <Link className="btn btn-light text-primary ms-lg-3 px-3 fw-semibold rounded-pill" to="/agregar">
                 Publicar Propiedad
               </Link>
             </li>
